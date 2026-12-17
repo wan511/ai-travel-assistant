@@ -1,0 +1,10 @@
+{
+  "name": "AI 城市旅行助手",
+  "short_name": "旅行助手",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#315fdb",
+  "lang": "zh-CN",
+  "description": "基于地图工具与可解释约束的城市行程规划助手。"
+}

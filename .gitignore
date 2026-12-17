@@ -1,0 +1,14 @@
+.venv/
+.tools/
+node_modules/
+dist/
+work/
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+*.tsbuildinfo
+data/*.sqlite3
+data/*.sqlite3-shm
+data/*.sqlite3-wal

@@ -1,0 +1,37 @@
+.trip-sharing { display: grid; gap: 10px; padding-top: 16px; border-top: 1px solid #e4e8ef; }
+.trip-sharing h3 { margin: 0; color: #263450; font-size: 16px; overflow-wrap: anywhere; }
+.trip-sharing p { margin: 0; color: #637087; font-size: 14px; line-height: 1.65; }
+.sharing-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.sharing-actions .ant-btn { font-size: 14px; }
+.trip-sharing .sharing-notice { color: #237052; }
+.trip-sharing .sharing-hint { color: #7d899b; }
+.share-list { display: grid; gap: 12px; max-height: 440px; overflow-y: auto; }
+.share-link-card { display: grid; gap: 10px; padding: 14px; border: 1px solid #dfe5ef; border-radius: 9px; background: #f8faff; }
+.share-link-card strong { font-size: 14px; color: #314462; }
+.share-link-card .ant-input { min-width: 0; font-size: 14px; }
+.shared-page { padding-bottom: 40px; }
+.shared-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; max-width: 960px; margin: 0 auto; padding: 25px 24px; }
+.shared-main { display: grid; gap: 20px; width: min(912px, calc(100% - 32px)); }
+.shared-overview, .shared-day, .shared-state { padding: 28px; border: 1px solid #dfe5ef; border-radius: 13px; background: #fff; box-shadow: 0 8px 24px #283e6310; overflow-wrap: anywhere; }
+.shared-overview h1 { font-size: clamp(24px, 4vw, 32px); line-height: 1.35; }
+.shared-overview p, .shared-day p, .shared-state { color: #57647a; font-size: 16px; line-height: 1.7; }
+.shared-overview .ant-alert { margin-top: 14px; }
+.shared-state { display: grid; justify-items: start; gap: 16px; }
+.shared-state h1 { margin: 0; }
+.shared-day-heading span { display: inline-block; margin-bottom: 8px; color: #375ec7; font-size: 14px; font-weight: 700; }
+.shared-day-heading h2 { margin-bottom: 8px; font-size: 22px; }
+.shared-activities { margin: 20px 0 0; padding: 0; list-style: none; }
+.shared-activities li { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 12px; padding: 20px 0; border-top: 1px solid #e8ecf3; }
+.shared-activities time { color: #375ec7; font-size: 16px; font-weight: 650; }
+.shared-activities h3 { margin-bottom: 8px; font-size: 18px; }
+.shared-activities h3 .ant-tag { font-weight: 400; }
+.shared-activities p { margin-bottom: 6px; }
+.shared-routes { padding: 18px; border-radius: 9px; background: #f3f6fc; }
+.shared-routes h3 { margin-bottom: 10px; font-size: 18px; }
+.shared-routes p { margin-bottom: 8px; font-size: 14px; }
+@media (max-width: 600px) {
+  .shared-overview, .shared-day, .shared-state { padding: 20px 16px; }
+  .shared-header { padding-inline: 16px; }
+  .shared-activities li { grid-template-columns: 1fr; gap: 8px; }
+  .sharing-actions .ant-btn { flex: 1 1 auto; }
+}

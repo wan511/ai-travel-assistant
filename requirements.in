@@ -1,0 +1,7 @@
+fastapi>=0.141.1,<0.142
+uvicorn>=0.35,<1
+pydantic-settings>=2.10,<3
+httpx>=0.28,<1
+psutil>=7,<8
+langgraph>=1.2,<2
+reportlab>=4.4,<5

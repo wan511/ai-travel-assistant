@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "amap-tools": {
+      "command": "D:\\download\\shixi\\111\\.venv\\Scripts\\python.exe",
+      "args": ["-m", "backend.mcp_server"],
+      "cwd": "D:\\download\\shixi\\111"
+    }
+  }
+}
